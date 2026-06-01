@@ -8,11 +8,10 @@ This project allows you to control 5 servo motors using hand gestures via a webc
 
 *(Add your project images here)*
 
-![Hardware Setup](Screenshot 2026-06-02 022936.png)
-*Description: Wiring and connections for the Arduino and servo motors.*
+![Hardware Setup](./Screenshot 2026-06-02 022936.png)
 
-![Software in Action](Screenshot 2026-06-02 023038.png)
-*Description: The program running, showing hand tracking and calibration.*
+![Software in Action](/Screenshot 2026-06-02 023038.png)
+
 
 ---
 
